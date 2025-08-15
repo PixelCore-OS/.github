@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a crash, regression, or build issue in PixelCore OS
+labels: ["bug"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device & Codename
+      placeholder: "e.g., Poco X5 Pro (redwood)"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: PixelCore OS Version / Build
+      placeholder: "e.g., PixelCore-OS-2.3-redwood-20261221-NANO-OFFICIAL"
+    validations:
+      required: true
+  - type: dropdown
+    id: flash_type
+    attributes:
+      label: Installation Type
+      options:
+        - Clean flash
+        - Dirty flash
+        - Build / compile error
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Issue
+      description: Explain what happened and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Tap '...'
+        3. Observe crash / issue
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs
+      description: Attach or paste logcat, tombstone, or build error output (redact any personal info or tokens).
+      render: text

@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest an improvement or feature for PixelCore OS
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the feature or improvement you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Motivation / Upstream Reference
+      description: Explain why this helps PixelCore OS users and link any relevant AOSP/LineageOS references.
